@@ -65,9 +65,7 @@ AI Research Agent/
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<repo-name>.git
-cd <repo-name>
-
+git clone [https://github.com/zohaib-ahmed-khan/AI-Research-Scout-django.git]
 ```
 
 ### 2. Create & Activate Virtual Environment
@@ -130,5 +128,4 @@ Open your browser and navigate to **`http://127.0.0.1:8000/`**.
 ## 👨‍💻 Author
 
 **Zohaib Ahmed Khan**
-
-* AI Engineer
+  AI Engineer
