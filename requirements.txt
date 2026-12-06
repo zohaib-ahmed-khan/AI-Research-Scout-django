@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+groq
+ddgs
+wikipedia
+arxiv
+watchdog
+django
