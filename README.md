@@ -1,4 +1,4 @@
-# 🚀 AI Research Scout — Autonomous Multi-Tool Research Agent
+# 🤖 AI Research Scout — Autonomous Multi-Tool Research Agent
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-MVT_Architecture-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -131,9 +131,4 @@ Open your browser and navigate to **`http://127.0.0.1:8000/`**.
 
 **Zohaib Ahmed Khan**
 
-*Aspiring Data Scientist & AI Engineer*
-
-
-Isko GitHub repo mein **Add a README** par click karke paste kar dein (bas `<your-username>/<repo-name>` ko apne actual repo link se replace kar lena). Iske baad bataiye jab PythonAnywhere par deploy shuru karna ho!
-
-```
+* AI Engineer
